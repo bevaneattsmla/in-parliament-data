@@ -1,6 +1,18 @@
 {
   "releases": [
     {
+      "id": "2026-12-03_sandalwood-industry-still-waiting-on-promised-consultation",
+      "iso": "2026-12-03",
+      "title": "Sandalwood industry still waiting on promised consultation.",
+      "url": "/s/2026-12-03-Media-Release-Sandalwood-industry-still-waiting-on-promised-consultation.pdf",
+      "portfolios": [
+        "Forestry",
+        "Regional WA"
+      ],
+      "thread": "forestry",
+      "summary": "Bevan says the Government promised to consult the sandalwood industry when he raised the issue in Parliament on 17 September, but nearly three months later industry representatives tell him it has not happened. Wescorp reports no contact from the Minister since her 3 September visit, and was referred back to her by DBCA and DPIRD when it asked about the transition in November. With the Forest Products Commission due to leave commercial harvesting in June 2027, he is calling on the Government to engage industry and deliver a viable replacement model, including a plan for regeneration, which has historically been funded from commercial revenue."
+    },
+    {
       "id": "2026-11-27_warren-blackwood-is-playing-its-part",
       "iso": "2026-11-27",
       "title": "Warren–Blackwood is playing its part. Now it's time for the Government to play theirs.",
